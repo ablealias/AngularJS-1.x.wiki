@@ -1,5 +1,5 @@
 ````
-var angularFormsApp = angular.module('angularFormsApp',[]);
+var angularFormsApp = angular.module('angularFormsApp',["ngRoute"]);
 angularFormsApp.config(function ($routeProvider){
 	$routeProvider
 		.when("/home",{
