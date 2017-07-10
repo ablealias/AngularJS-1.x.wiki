@@ -1,5 +1,3 @@
-AngularJS Routing Example
--------------------------------------
 ````
 var angularFormsApp = angular.module('angularFormsApp',[]);
 angularFormsApp.config(function ($routeProvider){
